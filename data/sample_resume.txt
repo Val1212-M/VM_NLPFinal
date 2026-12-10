@@ -1,0 +1,23 @@
+Jordan Rivera (fictional sample résumé)
+jordan.rivera@example.com | Springfield
+
+SUMMARY
+Data analyst with four years of experience turning messy operational data into clear reports.
+Comfortable presenting findings to managers and communicating results to non-technical teams.
+
+SKILLS
+SQL, Python (pandas, NumPy), Excel, Tableau, statistics, data visualisation, Git
+
+EXPERIENCE
+Data Analyst, Example Retail Co. (2022 - present)
+- Wrote SQL queries against a PostgreSQL warehouse to track weekly store performance.
+- Built Tableau dashboards used by 40 regional managers.
+- Automated a monthly Excel report with Python and pandas, saving six hours per month.
+- Ran an A/B test on checkout emails and explained the results to the marketing team.
+
+Junior Analyst, Sample Logistics Ltd. (2020 - 2022)
+- Cleaned shipment data and documented metric definitions.
+- Collaborated with operations leads on a delivery-time forecasting project.
+
+EDUCATION
+B.S. in Economics, Example State University

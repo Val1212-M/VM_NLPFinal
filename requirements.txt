@@ -1,0 +1,4 @@
+# Build-time dependencies (Netlify installs this file automatically before the build command).
+spacy==3.8.21
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+nltk==3.9.4

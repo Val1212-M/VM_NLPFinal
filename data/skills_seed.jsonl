@@ -1,0 +1,295 @@
+{"label": "SKILL", "pattern": "python", "id": "python", "category": "programming"}
+{"label": "SKILL", "pattern": "java", "id": "java", "category": "programming"}
+{"label": "SKILL", "pattern": "javascript", "id": "javascript", "category": "programming"}
+{"label": "SKILL", "pattern": "js", "id": "javascript", "category": "programming"}
+{"label": "SKILL", "pattern": "ecmascript", "id": "javascript", "category": "programming"}
+{"label": "SKILL", "pattern": "typescript", "id": "typescript", "category": "programming"}
+{"label": "SKILL", "pattern": "scala", "id": "scala", "category": "programming"}
+{"label": "SKILL", "pattern": "c++", "id": "c++", "category": "programming"}
+{"label": "SKILL", "pattern": "cpp", "id": "c++", "category": "programming"}
+{"label": "SKILL", "pattern": "c#", "id": "c#", "category": "programming"}
+{"label": "SKILL", "pattern": "csharp", "id": "c#", "category": "programming"}
+{"label": "SKILL", "pattern": "rust", "id": "rust", "category": "programming"}
+{"label": "SKILL", "pattern": "kotlin", "id": "kotlin", "category": "programming"}
+{"label": "SKILL", "pattern": "swift", "id": "swift", "category": "programming"}
+{"label": "SKILL", "pattern": "php", "id": "php", "category": "programming"}
+{"label": "SKILL", "pattern": "ruby", "id": "ruby", "category": "programming"}
+{"label": "SKILL", "pattern": "bash", "id": "bash", "category": "programming"}
+{"label": "SKILL", "pattern": "shell scripting", "id": "bash", "category": "programming"}
+{"label": "SKILL", "pattern": "bash scripting", "id": "bash", "category": "programming"}
+{"label": "SKILL", "pattern": "vba", "id": "vba", "category": "programming"}
+{"label": "SKILL", "pattern": "sql", "id": "sql", "category": "programming"}
+{"label": "SKILL", "pattern": "t-sql", "id": "t-sql", "category": "programming"}
+{"label": "SKILL", "pattern": "tsql", "id": "t-sql", "category": "programming"}
+{"label": "SKILL", "pattern": "matlab", "id": "matlab", "category": "programming"}
+{"label": "TOOL", "pattern": "sas", "id": "sas", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "spss", "id": "spss", "category": "analyst_tools"}
+{"label": "SKILL", "pattern": "html", "id": "html", "category": "web"}
+{"label": "SKILL", "pattern": "html5", "id": "html", "category": "web"}
+{"label": "SKILL", "pattern": "css", "id": "css", "category": "web"}
+{"label": "SKILL", "pattern": "css3", "id": "css", "category": "web"}
+{"label": "TOOL", "pattern": "react", "id": "react", "category": "web"}
+{"label": "TOOL", "pattern": "react.js", "id": "react", "category": "web"}
+{"label": "TOOL", "pattern": "reactjs", "id": "react", "category": "web"}
+{"label": "TOOL", "pattern": "angular", "id": "angular", "category": "web"}
+{"label": "TOOL", "pattern": "angularjs", "id": "angular", "category": "web"}
+{"label": "TOOL", "pattern": "vue.js", "id": "vue.js", "category": "web"}
+{"label": "TOOL", "pattern": "vue", "id": "vue.js", "category": "web"}
+{"label": "TOOL", "pattern": "vuejs", "id": "vue.js", "category": "web"}
+{"label": "TOOL", "pattern": "next.js", "id": "next.js", "category": "web"}
+{"label": "TOOL", "pattern": "nextjs", "id": "next.js", "category": "web"}
+{"label": "TOOL", "pattern": "node.js", "id": "node.js", "category": "web"}
+{"label": "TOOL", "pattern": "nodejs", "id": "node.js", "category": "web"}
+{"label": "TOOL", "pattern": "redux", "id": "redux", "category": "web"}
+{"label": "SKILL", "pattern": "graphql", "id": "graphql", "category": "web"}
+{"label": "SKILL", "pattern": "rest api", "id": "rest api", "category": "web"}
+{"label": "SKILL", "pattern": "rest apis", "id": "rest api", "category": "web"}
+{"label": "SKILL", "pattern": "restful apis", "id": "rest api", "category": "web"}
+{"label": "SKILL", "pattern": "restful api", "id": "rest api", "category": "web"}
+{"label": "SKILL", "pattern": "restful services", "id": "rest api", "category": "web"}
+{"label": "TOOL", "pattern": "django", "id": "django", "category": "web"}
+{"label": "TOOL", "pattern": "flask", "id": "flask", "category": "web"}
+{"label": "TOOL", "pattern": "fastapi", "id": "fastapi", "category": "web"}
+{"label": "TOOL", "pattern": "spring boot", "id": "spring boot", "category": "web"}
+{"label": "TOOL", "pattern": ".net", "id": ".net", "category": "web"}
+{"label": "TOOL", "pattern": "dotnet", "id": ".net", "category": "web"}
+{"label": "TOOL", "pattern": "asp.net", "id": ".net", "category": "web"}
+{"label": "TOOL", "pattern": "webpack", "id": "webpack", "category": "web"}
+{"label": "TOOL", "pattern": "tailwind css", "id": "tailwind css", "category": "web"}
+{"label": "TOOL", "pattern": "tailwind", "id": "tailwind css", "category": "web"}
+{"label": "SKILL", "pattern": "accessibility", "id": "accessibility", "category": "web"}
+{"label": "SKILL", "pattern": "web accessibility", "id": "accessibility", "category": "web"}
+{"label": "SKILL", "pattern": "wcag", "id": "accessibility", "category": "web"}
+{"label": "SKILL", "pattern": "responsive design", "id": "responsive design", "category": "web"}
+{"label": "SKILL", "pattern": "microservices", "id": "microservices", "category": "engineering"}
+{"label": "SKILL", "pattern": "microservice architecture", "id": "microservices", "category": "engineering"}
+{"label": "SKILL", "pattern": "system design", "id": "system design", "category": "engineering"}
+{"label": "SKILL", "pattern": "unit testing", "id": "unit testing", "category": "testing"}
+{"label": "SKILL", "pattern": "unit tests", "id": "unit testing", "category": "testing"}
+{"label": "SKILL", "pattern": "test automation", "id": "test automation", "category": "testing"}
+{"label": "SKILL", "pattern": "automated testing", "id": "test automation", "category": "testing"}
+{"label": "TOOL", "pattern": "jest", "id": "jest", "category": "testing"}
+{"label": "TOOL", "pattern": "cypress", "id": "cypress", "category": "testing"}
+{"label": "TOOL", "pattern": "selenium", "id": "selenium", "category": "testing"}
+{"label": "TOOL", "pattern": "pytest", "id": "pytest", "category": "testing"}
+{"label": "SKILL", "pattern": "object-oriented programming", "id": "object-oriented programming", "category": "engineering"}
+{"label": "SKILL", "pattern": "oop", "id": "object-oriented programming", "category": "engineering"}
+{"label": "SKILL", "pattern": "object oriented programming", "id": "object-oriented programming", "category": "engineering"}
+{"label": "SKILL", "pattern": "data structures", "id": "data structures", "category": "engineering"}
+{"label": "SKILL", "pattern": "algorithms", "id": "algorithms", "category": "engineering"}
+{"label": "TOOL", "pattern": "postgresql", "id": "postgresql", "category": "databases"}
+{"label": "TOOL", "pattern": "postgres", "id": "postgresql", "category": "databases"}
+{"label": "TOOL", "pattern": "mysql", "id": "mysql", "category": "databases"}
+{"label": "TOOL", "pattern": "mongodb", "id": "mongodb", "category": "databases"}
+{"label": "TOOL", "pattern": "mongo", "id": "mongodb", "category": "databases"}
+{"label": "TOOL", "pattern": "redis", "id": "redis", "category": "databases"}
+{"label": "TOOL", "pattern": "sql server", "id": "sql server", "category": "databases"}
+{"label": "TOOL", "pattern": "microsoft sql server", "id": "sql server", "category": "databases"}
+{"label": "TOOL", "pattern": "ms sql server", "id": "sql server", "category": "databases"}
+{"label": "TOOL", "pattern": "mssql", "id": "sql server", "category": "databases"}
+{"label": "TOOL", "pattern": "oracle", "id": "oracle", "category": "databases"}
+{"label": "TOOL", "pattern": "elasticsearch", "id": "elasticsearch", "category": "databases"}
+{"label": "TOOL", "pattern": "elastic search", "id": "elasticsearch", "category": "databases"}
+{"label": "TOOL", "pattern": "cassandra", "id": "cassandra", "category": "databases"}
+{"label": "TOOL", "pattern": "dynamodb", "id": "dynamodb", "category": "databases"}
+{"label": "SKILL", "pattern": "nosql", "id": "nosql", "category": "databases"}
+{"label": "TOOL", "pattern": "spark", "id": "spark", "category": "big_data"}
+{"label": "TOOL", "pattern": "apache spark", "id": "spark", "category": "big_data"}
+{"label": "TOOL", "pattern": "pyspark", "id": "spark", "category": "big_data"}
+{"label": "TOOL", "pattern": "hadoop", "id": "hadoop", "category": "big_data"}
+{"label": "TOOL", "pattern": "kafka", "id": "kafka", "category": "big_data"}
+{"label": "TOOL", "pattern": "apache kafka", "id": "kafka", "category": "big_data"}
+{"label": "TOOL", "pattern": "airflow", "id": "airflow", "category": "big_data"}
+{"label": "TOOL", "pattern": "apache airflow", "id": "airflow", "category": "big_data"}
+{"label": "TOOL", "pattern": "dbt", "id": "dbt", "category": "big_data"}
+{"label": "TOOL", "pattern": "snowflake", "id": "snowflake", "category": "big_data"}
+{"label": "TOOL", "pattern": "databricks", "id": "databricks", "category": "big_data"}
+{"label": "TOOL", "pattern": "bigquery", "id": "bigquery", "category": "big_data"}
+{"label": "TOOL", "pattern": "big query", "id": "bigquery", "category": "big_data"}
+{"label": "TOOL", "pattern": "redshift", "id": "redshift", "category": "big_data"}
+{"label": "TOOL", "pattern": "amazon redshift", "id": "redshift", "category": "big_data"}
+{"label": "SKILL", "pattern": "etl", "id": "etl", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "elt", "id": "etl", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "etl pipelines", "id": "etl", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data modeling", "id": "data modeling", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data modelling", "id": "data modeling", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data warehousing", "id": "data warehousing", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data warehouse", "id": "data warehousing", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data pipeline", "id": "data pipeline", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data pipelines", "id": "data pipeline", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data governance", "id": "data governance", "category": "data_engineering"}
+{"label": "SKILL", "pattern": "data quality", "id": "data quality", "category": "data_engineering"}
+{"label": "TOOL", "pattern": "aws", "id": "aws", "category": "cloud"}
+{"label": "TOOL", "pattern": "amazon web services", "id": "aws", "category": "cloud"}
+{"label": "TOOL", "pattern": "azure", "id": "azure", "category": "cloud"}
+{"label": "TOOL", "pattern": "microsoft azure", "id": "azure", "category": "cloud"}
+{"label": "TOOL", "pattern": "gcp", "id": "gcp", "category": "cloud"}
+{"label": "TOOL", "pattern": "google cloud platform", "id": "gcp", "category": "cloud"}
+{"label": "TOOL", "pattern": "google cloud", "id": "gcp", "category": "cloud"}
+{"label": "TOOL", "pattern": "docker", "id": "docker", "category": "devops"}
+{"label": "TOOL", "pattern": "kubernetes", "id": "kubernetes", "category": "devops"}
+{"label": "TOOL", "pattern": "k8s", "id": "kubernetes", "category": "devops"}
+{"label": "TOOL", "pattern": "terraform", "id": "terraform", "category": "devops"}
+{"label": "TOOL", "pattern": "ansible", "id": "ansible", "category": "devops"}
+{"label": "TOOL", "pattern": "jenkins", "id": "jenkins", "category": "devops"}
+{"label": "TOOL", "pattern": "github actions", "id": "github actions", "category": "devops"}
+{"label": "TOOL", "pattern": "gitlab ci", "id": "gitlab ci", "category": "devops"}
+{"label": "SKILL", "pattern": "ci/cd", "id": "ci/cd", "category": "devops"}
+{"label": "SKILL", "pattern": "continuous integration", "id": "ci/cd", "category": "devops"}
+{"label": "SKILL", "pattern": "continuous delivery", "id": "ci/cd", "category": "devops"}
+{"label": "TOOL", "pattern": "git", "id": "git", "category": "devops"}
+{"label": "TOOL", "pattern": "github", "id": "git", "category": "devops"}
+{"label": "TOOL", "pattern": "gitlab", "id": "git", "category": "devops"}
+{"label": "SKILL", "pattern": "linux", "id": "linux", "category": "devops"}
+{"label": "SKILL", "pattern": "unix", "id": "linux", "category": "devops"}
+{"label": "TOOL", "pattern": "helm", "id": "helm", "category": "devops"}
+{"label": "TOOL", "pattern": "prometheus", "id": "prometheus", "category": "devops"}
+{"label": "TOOL", "pattern": "grafana", "id": "grafana", "category": "devops"}
+{"label": "SKILL", "pattern": "infrastructure as code", "id": "infrastructure as code", "category": "devops"}
+{"label": "SKILL", "pattern": "iac", "id": "infrastructure as code", "category": "devops"}
+{"label": "SKILL", "pattern": "networking", "id": "networking", "category": "devops"}
+{"label": "SKILL", "pattern": "tcp/ip", "id": "networking", "category": "devops"}
+{"label": "SKILL", "pattern": "cloud security", "id": "cloud security", "category": "security"}
+{"label": "TOOL", "pattern": "lambda", "id": "lambda", "category": "cloud"}
+{"label": "TOOL", "pattern": "aws lambda", "id": "lambda", "category": "cloud"}
+{"label": "SKILL", "pattern": "serverless", "id": "serverless", "category": "cloud"}
+{"label": "SKILL", "pattern": "observability", "id": "observability", "category": "devops"}
+{"label": "SKILL", "pattern": "site reliability engineering", "id": "site reliability engineering", "category": "devops"}
+{"label": "SKILL", "pattern": "sre", "id": "site reliability engineering", "category": "devops"}
+{"label": "SKILL", "pattern": "machine learning", "id": "machine learning", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "ml", "id": "machine learning", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "deep learning", "id": "deep learning", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "natural language processing", "id": "natural language processing", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "nlp", "id": "natural language processing", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "computer vision", "id": "computer vision", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "large language models", "id": "large language models", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "llms", "id": "large language models", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "llm", "id": "large language models", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "large language model", "id": "large language models", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "generative ai", "id": "generative ai", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "genai", "id": "generative ai", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "gen ai", "id": "generative ai", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "tensorflow", "id": "tensorflow", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "pytorch", "id": "pytorch", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "keras", "id": "keras", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "scikit-learn", "id": "scikit-learn", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "sklearn", "id": "scikit-learn", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "scikit learn", "id": "scikit-learn", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "xgboost", "id": "xgboost", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "hugging face", "id": "hugging face", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "huggingface", "id": "hugging face", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "hugging face transformers", "id": "hugging face", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "mlops", "id": "mlops", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "ml ops", "id": "mlops", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "mlflow", "id": "mlflow", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "feature engineering", "id": "feature engineering", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "model deployment", "id": "model deployment", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "deploying models", "id": "model deployment", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "time series", "id": "time series", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "time series analysis", "id": "time series", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "time-series forecasting", "id": "time series", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "forecasting", "id": "time series", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "recommender systems", "id": "recommender systems", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "recommendation systems", "id": "recommender systems", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "reinforcement learning", "id": "reinforcement learning", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "pandas", "id": "pandas", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "numpy", "id": "numpy", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "jupyter", "id": "jupyter", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "jupyter notebooks", "id": "jupyter", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "langchain", "id": "langchain", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "vector databases", "id": "vector databases", "category": "ml_ai"}
+{"label": "SKILL", "pattern": "vector database", "id": "vector databases", "category": "ml_ai"}
+{"label": "TOOL", "pattern": "microsoft excel", "id": "excel", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "ms excel", "id": "excel", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "tableau", "id": "tableau", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "power bi", "id": "power bi", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "powerbi", "id": "power bi", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "looker", "id": "looker", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "looker studio", "id": "looker", "category": "analyst_tools"}
+{"label": "TOOL", "pattern": "google sheets", "id": "google sheets", "category": "analyst_tools"}
+{"label": "SKILL", "pattern": "statistics", "id": "statistics", "category": "analytics"}
+{"label": "SKILL", "pattern": "statistical analysis", "id": "statistics", "category": "analytics"}
+{"label": "SKILL", "pattern": "statistical modeling", "id": "statistics", "category": "analytics"}
+{"label": "SKILL", "pattern": "data visualization", "id": "data visualization", "category": "analytics"}
+{"label": "SKILL", "pattern": "data visualisation", "id": "data visualization", "category": "analytics"}
+{"label": "SKILL", "pattern": "data viz", "id": "data visualization", "category": "analytics"}
+{"label": "SKILL", "pattern": "a/b testing", "id": "a/b testing", "category": "analytics"}
+{"label": "SKILL", "pattern": "ab testing", "id": "a/b testing", "category": "analytics"}
+{"label": "SKILL", "pattern": "a/b tests", "id": "a/b testing", "category": "analytics"}
+{"label": "SKILL", "pattern": "a/b test", "id": "a/b testing", "category": "analytics"}
+{"label": "SKILL", "pattern": "split testing", "id": "a/b testing", "category": "analytics"}
+{"label": "SKILL", "pattern": "experimental design", "id": "experimental design", "category": "analytics"}
+{"label": "SKILL", "pattern": "experiment design", "id": "experimental design", "category": "analytics"}
+{"label": "SKILL", "pattern": "data analysis", "id": "data analysis", "category": "analytics"}
+{"label": "SKILL", "pattern": "data analytics", "id": "data analysis", "category": "analytics"}
+{"label": "SKILL", "pattern": "data cleaning", "id": "data cleaning", "category": "analytics"}
+{"label": "SKILL", "pattern": "data wrangling", "id": "data cleaning", "category": "analytics"}
+{"label": "SKILL", "pattern": "regression", "id": "regression", "category": "analytics"}
+{"label": "SKILL", "pattern": "regression analysis", "id": "regression", "category": "analytics"}
+{"label": "SKILL", "pattern": "hypothesis testing", "id": "hypothesis testing", "category": "analytics"}
+{"label": "SKILL", "pattern": "business intelligence", "id": "business intelligence", "category": "analytics"}
+{"label": "SKILL", "pattern": "bi", "id": "business intelligence", "category": "analytics"}
+{"label": "SKILL", "pattern": "dashboarding", "id": "dashboarding", "category": "analytics"}
+{"label": "SKILL", "pattern": "dashboard development", "id": "dashboarding", "category": "analytics"}
+{"label": "SKILL", "pattern": "financial modeling", "id": "financial modeling", "category": "analytics"}
+{"label": "SKILL", "pattern": "financial modelling", "id": "financial modeling", "category": "analytics"}
+{"label": "TOOL", "pattern": "google analytics", "id": "google analytics", "category": "marketing"}
+{"label": "TOOL", "pattern": "ga4", "id": "google analytics", "category": "marketing"}
+{"label": "SKILL", "pattern": "seo", "id": "seo", "category": "marketing"}
+{"label": "SKILL", "pattern": "search engine optimization", "id": "seo", "category": "marketing"}
+{"label": "SKILL", "pattern": "sem", "id": "sem", "category": "marketing"}
+{"label": "SKILL", "pattern": "search engine marketing", "id": "sem", "category": "marketing"}
+{"label": "SKILL", "pattern": "digital marketing", "id": "digital marketing", "category": "marketing"}
+{"label": "SKILL", "pattern": "market research", "id": "market research", "category": "marketing"}
+{"label": "TOOL", "pattern": "salesforce", "id": "salesforce", "category": "marketing"}
+{"label": "TOOL", "pattern": "hubspot", "id": "hubspot", "category": "marketing"}
+{"label": "SKILL", "pattern": "email marketing", "id": "email marketing", "category": "marketing"}
+{"label": "SKILL", "pattern": "marketing automation", "id": "marketing automation", "category": "marketing"}
+{"label": "SKILL", "pattern": "crm", "id": "crm", "category": "marketing"}
+{"label": "TOOL", "pattern": "google ads", "id": "google ads", "category": "marketing"}
+{"label": "TOOL", "pattern": "adwords", "id": "google ads", "category": "marketing"}
+{"label": "SKILL", "pattern": "social media marketing", "id": "social media marketing", "category": "marketing"}
+{"label": "SKILL", "pattern": "content strategy", "id": "content strategy", "category": "marketing"}
+{"label": "SKILL", "pattern": "copywriting", "id": "copywriting", "category": "marketing"}
+{"label": "SKILL", "pattern": "customer segmentation", "id": "customer segmentation", "category": "marketing"}
+{"label": "SKILL", "pattern": "segmentation", "id": "customer segmentation", "category": "marketing"}
+{"label": "SKILL", "pattern": "attribution modeling", "id": "attribution modeling", "category": "marketing"}
+{"label": "SKILL", "pattern": "marketing attribution", "id": "attribution modeling", "category": "marketing"}
+{"label": "SKILL", "pattern": "agile", "id": "agile", "category": "process"}
+{"label": "SKILL", "pattern": "scrum", "id": "agile", "category": "process"}
+{"label": "TOOL", "pattern": "jira", "id": "jira", "category": "process"}
+{"label": "TOOL", "pattern": "figma", "id": "figma", "category": "design"}
+{"label": "SKILL", "pattern": "product management", "id": "product management", "category": "process"}
+{"label": "SKILL", "pattern": "project management", "id": "project management", "category": "process"}
+{"label": "SKILL", "pattern": "user research", "id": "user research", "category": "design"}
+{"label": "SKILL", "pattern": "ux design", "id": "ux design", "category": "design"}
+{"label": "SKILL", "pattern": "ui/ux", "id": "ux design", "category": "design"}
+{"label": "SKILL", "pattern": "user experience design", "id": "ux design", "category": "design"}
+{"label": "SOFT_SKILL", "pattern": "communication", "id": "communication", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "communication skills", "id": "communication", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "teamwork", "id": "teamwork", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "problem solving", "id": "problem solving", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "problem-solving", "id": "problem solving", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "leadership", "id": "leadership", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "collaboration", "id": "collaboration", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "attention to detail", "id": "attention to detail", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "detail-oriented", "id": "attention to detail", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "detail oriented", "id": "attention to detail", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "time management", "id": "time management", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "stakeholder management", "id": "stakeholder management", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "presentation skills", "id": "presentation skills", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "public speaking", "id": "presentation skills", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "critical thinking", "id": "critical thinking", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "mentoring", "id": "mentoring", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "mentorship", "id": "mentoring", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "storytelling", "id": "storytelling", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "data storytelling", "id": "storytelling", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "adaptability", "id": "adaptability", "category": "soft"}
+{"label": "SOFT_SKILL", "pattern": "negotiation", "id": "negotiation", "category": "soft"}
+{"label": "SKILL", "pattern": [{"ORTH": "R"}], "id": "r", "category": "programming", "case_sensitive": "R"}
+{"label": "SKILL", "pattern": "rstudio", "id": "r", "category": "programming"}
+{"label": "SKILL", "pattern": "r programming", "id": "r", "category": "programming"}
+{"label": "SKILL", "pattern": [{"ORTH": "Go"}], "id": "go", "category": "programming", "case_sensitive": "Go"}
+{"label": "SKILL", "pattern": "golang", "id": "go", "category": "programming"}
+{"label": "SKILL", "pattern": [{"ORTH": "C"}], "id": "c", "category": "programming", "case_sensitive": "C"}
+{"label": "TOOL", "pattern": [{"ORTH": "Excel"}], "id": "excel", "category": "analyst_tools", "case_sensitive": "Excel"}

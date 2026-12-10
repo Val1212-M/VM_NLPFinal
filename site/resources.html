@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources · Résumé ↔ Job Posting Matcher</title>
+  <meta name="description" content="Every link the Résumé ↔ Job Posting Matcher relies on: library documentation, datasets, the repository and the guide.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Résumé <span aria-hidden="true">↔</span><span class="sr-only">and</span> Job Posting Matcher</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html#dashboard">Dashboard</a></li>
+          <li><a href="index.html#resume">Check your résumé</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="resources.html" aria-current="page">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap resources">
+    <h1>Resources</h1>
+    <p class="lede">Every link this project relies on. Links open the official sites.</p>
+
+    <section aria-labelledby="r-project">
+      <h2 id="r-project">This project</h2>
+      <ul>
+        <li><a href="https://github.com/Val1212-M/VM_NLPFinal" rel="noopener">GitHub repository: Val1212-M/VM_NLPFinal</a>
+          (code, data, tests and design docs)</li>
+        <li><a href="https://claude.ai/artifact/K55JqCeSxXULMmzki6yv73" rel="noopener">Step-by-step guide</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-nltk">
+      <h2 id="r-nltk"><span class="badge nltk">NLTK</span> NLTK 3.9.4</h2>
+      <ul>
+        <li><a href="https://www.nltk.org/" rel="noopener">NLTK documentation</a></li>
+        <li><a href="https://www.nltk.org/api/nltk.tokenize.html" rel="noopener">nltk.tokenize (RegexpTokenizer, MWETokenizer)</a></li>
+        <li><a href="https://www.nltk.org/howto/collocations.html" rel="noopener">Collocations HOWTO (bigram/trigram finders, likelihood ratio)</a></li>
+        <li><a href="https://www.nltk.org/api/nltk.probability.html" rel="noopener">nltk.probability (FreqDist, ConditionalFreqDist)</a></li>
+        <li><a href="https://www.nltk.org/api/nltk.stem.porter.html" rel="noopener">nltk.stem.porter (PorterStemmer)</a></li>
+        <li><a href="https://www.nltk.org/data.html" rel="noopener">Installing NLTK data (stopwords corpus)</a></li>
+        <li><a href="https://www.nltk.org/api/nltk.metrics.scores.html" rel="noopener">nltk.metrics.scores (precision, recall, F-measure)</a></li>
+        <li><a href="https://www.nltk.org/book/" rel="noopener">Natural Language Processing with Python (the NLTK book)</a></li>
+        <li><a href="https://pypi.org/project/nltk/" rel="noopener">nltk on PyPI</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-spacy">
+      <h2 id="r-spacy"><span class="badge spacy">spaCy</span> spaCy 3.8 and en_core_web_sm 3.8.0</h2>
+      <ul>
+        <li><a href="https://spacy.io/usage" rel="noopener">spaCy documentation</a></li>
+        <li><a href="https://spacy.io/models/en#en_core_web_sm" rel="noopener">en_core_web_sm model page</a></li>
+        <li><a href="https://spacy.io/usage/rule-based-matching#entityruler" rel="noopener">Rule-based matching: EntityRuler</a></li>
+        <li><a href="https://spacy.io/api/entityruler" rel="noopener">EntityRuler API</a></li>
+        <li><a href="https://spacy.io/usage/linguistic-features#named-entities" rel="noopener">Linguistic features: named entities</a></li>
+        <li><a href="https://spacy.io/usage/linguistic-features#noun-chunks" rel="noopener">Linguistic features: noun chunks</a></li>
+        <li><a href="https://github.com/explosion/spacy-models/releases/tag/en_core_web_sm-3.8.0" rel="noopener">en_core_web_sm 3.8.0 release (wheel used at build time)</a></li>
+        <li><a href="https://pypi.org/project/spacy/" rel="noopener">spacy on PyPI</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-pyodide">
+      <h2 id="r-pyodide">Pyodide 314.0.8 (Python in the browser)</h2>
+      <ul>
+        <li><a href="https://pyodide.org/en/stable/" rel="noopener">Pyodide documentation</a></li>
+        <li><a href="https://pyodide.org/en/stable/usage/webworker.html" rel="noopener">Using Pyodide in a Web Worker</a></li>
+        <li><a href="https://pyodide.org/en/stable/usage/loading-packages.html" rel="noopener">Loading packages</a></li>
+        <li><a href="https://pyodide.org/en/stable/usage/packages-in-pyodide.html" rel="noopener">Packages built in Pyodide (includes nltk)</a></li>
+        <li><a href="https://github.com/pyodide/pyodide/releases/tag/314.0.8" rel="noopener">Pyodide 314.0.8 release</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-netlify">
+      <h2 id="r-netlify">Netlify (static hosting and build)</h2>
+      <ul>
+        <li><a href="https://docs.netlify.com/configure-builds/file-based-configuration/" rel="noopener">File-based configuration (netlify.toml)</a></li>
+        <li><a href="https://docs.netlify.com/configure-builds/overview/" rel="noopener">Build configuration overview</a></li>
+        <li><a href="https://docs.netlify.com/build/configure-builds/available-software-at-build-time/" rel="noopener">Available software at build time (Python version)</a></li>
+        <li><a href="https://docs.netlify.com/build/configure-builds/manage-dependencies/" rel="noopener">Manage dependencies (requirements.txt)</a></li>
+        <li><a href="https://docs.netlify.com/routing/headers/" rel="noopener">Custom headers</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-web">
+      <h2 id="r-web">Web platform and testing</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers" rel="noopener">MDN: Using Web Workers</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP" rel="noopener">MDN: Content Security Policy</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Live_Regions" rel="noopener">MDN: ARIA live regions</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/FileReader" rel="noopener">MDN: FileReader</a></li>
+        <li><a href="https://playwright.dev/docs/network" rel="noopener">Playwright: network events</a></li>
+        <li><a href="https://docs.pytest.org/" rel="noopener">pytest documentation</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-data">
+      <h2 id="r-data">Data sources</h2>
+      <ul>
+        <li><a href="https://github.com/Val1212-M/VM_NLPFinal/blob/main/data/postings_sample.jsonl" rel="noopener">data/postings_sample.jsonl</a>:
+          the job postings this site analyses. 240 synthetic postings generated by
+          <a href="https://github.com/Val1212-M/VM_NLPFinal/blob/main/scripts/generate_postings.py" rel="noopener">scripts/generate_postings.py</a>
+          plus 12 hand-written postings. Fictional companies, no personal data. Source "synthetic" or "handwritten",
+          license "project".</li>
+        <li><a href="https://github.com/Val1212-M/VM_NLPFinal/blob/main/data/skills_seed.jsonl" rel="noopener">data/skills_seed.jsonl</a>:
+          the hand-curated skill list (177 skills with aliases) used by the spaCy EntityRuler and the NLTK matcher.</li>
+        <li><a href="https://github.com/nltk/nltk_data" rel="noopener">NLTK data: stopwords corpus</a> (English list, 198 words).</li>
+        <li>Public datasets reviewed during research but <strong>not</strong> used in the build:
+          <a href="https://huggingface.co/datasets/jacob-hugging-face/job-descriptions" rel="noopener">jacob-hugging-face/job-descriptions</a>
+          (lowercased text, which hurts spaCy NER) and
+          <a href="https://huggingface.co/datasets/lukebarousse/data_jobs" rel="noopener">lukebarousse/data_jobs</a>
+          (Apache-2.0, skill lists without description text).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Résumé ↔ Job Posting Matcher, an NLP final project using NLTK and spaCy. Static site on Netlify; your résumé never
+        leaves your browser.</p>
+      <p><a href="index.html">Back to the app</a> ·
+        <a href="https://github.com/Val1212-M/VM_NLPFinal" rel="noopener">GitHub repository</a></p>
+    </div>
+  </footer>
+</body>
+</html>

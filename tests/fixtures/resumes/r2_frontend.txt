@@ -1,0 +1,5 @@
+Sam Lee (fictional)
+Frontend developer, 5 years. React.js, TypeScript, JavaScript, HTML5, CSS3, Redux, Jest.
+Built responsive design systems and audited sites against WCAG for accessibility.
+Worked in Agile teams with designers in Figma. Go-to person for performance work.
+Hobbies: I go hiking and I want to excel at chess.

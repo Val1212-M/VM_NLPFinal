@@ -1,0 +1,4 @@
+Chris Park (fictional)
+Platform engineer. Terraform and Ansible for infrastructure as code on Microsoft Azure and AWS.
+Linux administration, Bash and Golang tooling, Jenkins and GitHub Actions pipelines,
+Prometheus/Grafana monitoring, Helm charts on Kubernetes. Comfortable with TCP/IP networking.

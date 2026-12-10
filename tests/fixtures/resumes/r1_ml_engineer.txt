@@ -1,0 +1,5 @@
+Alex Moreno (fictional)
+Machine learning engineer. I build and deploy deep learning models with PyTorch and TensorFlow.
+Skills: Python, C++, Docker, Kubernetes, AWS, MLflow, Hugging Face, Git, CI/CD.
+Experience: trained NLP models for document classification; set up model deployment on K8s;
+mentored two junior engineers. Strong problem-solving and collaboration skills.

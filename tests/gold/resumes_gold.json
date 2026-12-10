@@ -1,0 +1,7 @@
+{
+  "sample_resume": ["sql", "python", "pandas", "numpy", "excel", "tableau", "statistics", "data visualization", "git", "postgresql", "a/b testing", "communication", "presentation skills", "data cleaning", "collaboration", "time series"],
+  "r1_ml_engineer": ["machine learning", "deep learning", "pytorch", "tensorflow", "python", "c++", "docker", "kubernetes", "aws", "mlflow", "hugging face", "git", "ci/cd", "natural language processing", "model deployment", "mentoring", "problem solving", "collaboration"],
+  "r2_frontend": ["react", "typescript", "javascript", "html", "css", "redux", "jest", "responsive design", "accessibility", "agile", "figma"],
+  "r3_marketing": ["seo", "google ads", "google analytics", "excel", "a/b testing", "customer segmentation", "hubspot", "salesforce", "crm", "market research", "r", "presentation skills"],
+  "r4_devops": ["terraform", "ansible", "infrastructure as code", "azure", "aws", "linux", "bash", "go", "jenkins", "github actions", "prometheus", "grafana", "helm", "kubernetes", "networking"]
+}

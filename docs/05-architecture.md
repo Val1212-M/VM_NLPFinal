@@ -175,3 +175,21 @@ computed in the browser).
 | Ambiguous skills (R, Go, C, Spark, Swift) | Case-sensitive patterns plus context words; test cases |
 | Lowercased public dataset hurts NER | Curated, cased sample is the primary input (03) |
 | Netlify Python version drift | Pin `PYTHON_VERSION=3.12` and exact package versions |
+
+## 9. As built (2026-12-10): decisions that refine the plan above
+
+The implementation follows sections 1–7. These decisions were made during the build; the code and
+tests are the source of truth.
+
+| Topic | Decision | Why |
+|---|---|---|
+| Corpus size | 252 postings (240 synthetic from `scripts/generate_postings.py`, 12 hand-written), 8 job families | The user asked for "a few hundred postings"; this overrides the 40–80 suggested in 03 |
+| Shared extractor | `nlp/textutils.py` holds the tokenizer **and** `SkillIndex.extract()`. The build counts demand with it and the browser matches résumés with it | Parity holds by construction; a Playwright test confirms that Pyodide and CPython give identical output for the sample résumé |
+| Ambiguous skills | `case_sensitive` = `R`, `Go`, `C`, `Excel`, plus the context rule `ambiguous_ok()` (rejects R&D, C-suite, go-to-market, "excel at") used by both NLTK and the spaCy post-filter. The EntityRuler also gets `R.`-style ORTH patterns because spaCy keeps "R." together as one token | Precision on common words |
+| Candidates | Collocation ∩ noun chunk candidates go to `candidates.json` with `decision` = `suggest`/`review`. **None are added automatically** | On the synthetic sample, every auto-added phrase was a template artifact |
+| Lemma map | Only maps to words that occur inside multi-word skills; never produces a single-word skill | "regressions" (as in model regressions) had become the skill "regression" |
+| `skills.json` extras | `label` (SKILL/TOOL/SOFT_SKILL per id) | Dashboard tags |
+| `stats.json` extras | `families`, `work_modes`, `spacy_skills`, `noun_chunks`, `top_words`, `agreement`, `ner_checks`, `example`, `pipeline`; `collocations` also has `skill_bigrams`/`skill_trigrams` | Dashboard panels with NLTK/spaCy labels |
+| Stopwords | NLTK corpus if `nltk.downloader` succeeds during the build, otherwise the vendored copy `data/nltk_stopwords_english.txt` (same 198 words). The browser gets the list in `skills.json` | Builds never fail on a download |
+| `generated_at` | The current UTC time, or `SOURCE_DATE_EPOCH` if set; every other byte is deterministic (tested) | Reproducible builds |
+| Evaluation | `scripts/evaluate.py` → `reports/eval.json` + [06-evaluation.md](06-evaluation.md) | Honest error report |

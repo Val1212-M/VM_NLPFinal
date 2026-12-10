@@ -1,0 +1,36 @@
+{
+ "have": [
+  "python",
+  "communication",
+  "sql",
+  "collaboration",
+  "git",
+  "excel",
+  "data visualization",
+  "statistics",
+  "tableau",
+  "a/b testing",
+  "pandas",
+  "postgresql",
+  "numpy",
+  "time series"
+ ],
+ "match_score": 51.7,
+ "missing": [
+  "aws",
+  "docker",
+  "problem solving",
+  "machine learning",
+  "kubernetes",
+  "attention to detail",
+  "spark",
+  "javascript",
+  "r",
+  "typescript",
+  "ci/cd",
+  "gcp",
+  "rest api",
+  "pytorch",
+  "storytelling"
+ ]
+}

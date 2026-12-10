@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé ↔ Job Posting Matcher (NLTK + spaCy)</title>
+  <meta name="description" content="See the most in-demand skills in job postings and check your résumé against them. Your résumé is analysed in your browser and never uploaded.">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Résumé <span aria-hidden="true">↔</span><span class="sr-only">and</span> Job Posting Matcher</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#resume">Check your résumé</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <h1>Which skills do employers ask for, and which ones does your résumé show?</h1>
+      <p class="lede">We analysed <strong data-bind="n_postings">…</strong> job postings with
+        <span class="badge nltk">NLTK</span> and <span class="badge spacy">spaCy</span> at build time.
+        Paste your résumé below and Python running <em>in your browser</em> compares it with that demand.</p>
+      <p class="legend">Every panel says which library produced it:
+        <span class="badge nltk">NLTK</span> statistics and matching,
+        <span class="badge spacy">spaCy</span> named entities, rules and noun chunks,
+        <span class="badge both">NLTK + spaCy</span> results that need both.</p>
+    </section>
+
+    <!-- ===================== Dashboard (static JSON, no Python needed) ===================== -->
+    <section id="dashboard" class="wrap" aria-labelledby="dash-h">
+      <h2 id="dash-h">Job market dashboard</h2>
+      <p class="muted" id="dash-meta">Loading the dashboard…</p>
+      <div class="grid">
+        <article class="panel wide" aria-labelledby="p-skills">
+          <header><h3 id="p-skills">Top in-demand skills</h3><span class="badge nltk">NLTK</span></header>
+          <p class="how">Share of postings that mention each skill. NLTK <code>RegexpTokenizer</code> +
+            <code>MWETokenizer</code> + alias map, counted with <code>FreqDist</code> (document frequency).</p>
+          <label class="inline">Job family
+            <select id="family-select"><option value="">All postings</option></select></label>
+          <ol class="bars" id="chart-skills"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-colloc">
+          <header><h3 id="p-colloc">Multi-word skills from collocations</h3><span class="badge nltk">NLTK</span></header>
+          <p class="how"><code>BigramCollocationFinder</code> / <code>TrigramCollocationFinder</code> scored by
+            likelihood ratio, then kept if the phrase is a known skill or alias.</p>
+          <ol class="bars" id="chart-colloc"></ol>
+          <details><summary>Raw top collocations (before the skill filter)</summary>
+            <p class="how">Not every frequent pair is a skill. This list shows what collocations find on their own.</p>
+            <ol class="plain" id="list-raw-colloc"></ol></details>
+        </article>
+
+        <article class="panel" aria-labelledby="p-words">
+          <header><h3 id="p-words">Top words after stopword removal</h3><span class="badge nltk">NLTK</span></header>
+          <p class="how"><code>FreqDist</code> over tokens that are not in NLTK's English stopword list or our
+            domain stoplist. Words marked <strong>skill</strong> are in the skill vocabulary.</p>
+          <ol class="bars" id="chart-words"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-ruler">
+          <header><h3 id="p-ruler">Skills and tools found by the EntityRuler</h3><span class="badge spacy">spaCy</span></header>
+          <p class="how"><code>entity_ruler</code> placed before <code>ner</code>, with phrase patterns matched on
+            <code>LOWER</code>. Labels: SKILL, TOOL, SOFT_SKILL. Number of postings.</p>
+          <ol class="bars" id="chart-ruler"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-titles">
+          <header><h3 id="p-titles">Top job titles</h3><span class="badge spacy">spaCy</span></header>
+          <p class="how">JOB_TITLE patterns in the EntityRuler, grouped by base title (for example, "Senior Data
+            Analyst" counts as Data Analyst). Number of postings.</p>
+          <ol class="bars" id="chart-titles"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-companies">
+          <header><h3 id="p-companies">Top companies</h3><span class="badge spacy">spaCy</span></header>
+          <p class="how">Named entities labelled <code>ORG</code> by <code>en_core_web_sm</code>. Number of postings.
+            <span id="company-check"></span></p>
+          <ol class="bars" id="chart-companies"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-locations">
+          <header><h3 id="p-locations">Top locations</h3><span class="badge spacy">spaCy</span></header>
+          <p class="how">Named entities labelled <code>GPE</code> or <code>LOC</code>. Cities and states are
+            counted separately. Number of postings. <span id="work-modes"></span></p>
+          <ol class="bars" id="chart-locations"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-chunks">
+          <header><h3 id="p-chunks">Frequent noun chunks</h3><span class="badge spacy">spaCy</span></header>
+          <p class="how"><code>doc.noun_chunks</code>, lemmatised, with determiners and generic heads removed.
+            Number of postings.</p>
+          <ol class="bars" id="chart-chunks"></ol>
+        </article>
+
+        <article class="panel" aria-labelledby="p-agree">
+          <header><h3 id="p-agree">NLTK and spaCy agreement</h3><span class="badge both">NLTK + spaCy</span></header>
+          <p class="how">For each posting we compare the skills found by the NLTK matcher with the skills found by the
+            spaCy EntityRuler.</p>
+          <dl class="kv" id="agree-kv"></dl>
+          <h4>Found only by NLTK</h4><ul class="chips" id="agree-nltk"></ul>
+          <h4>Found only by spaCy</h4><ul class="chips" id="agree-spacy"></ul>
+        </article>
+
+        <article class="panel" aria-labelledby="p-cand">
+          <header><h3 id="p-cand">New skill candidates</h3><span class="badge both">NLTK + spaCy</span></header>
+          <p class="how">Phrases that are both a strong NLTK collocation <em>and</em> a frequent spaCy noun chunk, but not
+            yet in the skill list. They are for human review, not added automatically.</p>
+          <ol class="plain" id="list-cand"></ol>
+        </article>
+
+        <article class="panel wide" aria-labelledby="p-example">
+          <header><h3 id="p-example">How spaCy read one posting</h3><span class="badge spacy">spaCy</span></header>
+          <p class="how">Entities in one hand-written posting. Labels appear after each highlighted span.</p>
+          <div class="ent-legend" id="ent-legend"></div>
+          <p class="example" id="ent-example"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Résumé check (Pyodide + NLTK in a Web Worker) ===================== -->
+    <section id="resume" class="wrap" aria-labelledby="resume-h">
+      <h2 id="resume-h">Check your résumé <span class="badge nltk">NLTK in your browser</span></h2>
+      <p class="privacy"><strong>Your résumé is analysed in your browser. It is never uploaded.</strong>
+        Python (Pyodide) and NLTK run inside this tab. Nothing you paste is sent, stored or logged.</p>
+      <div id="engine-status" class="status" role="status" aria-live="polite">Starting Python in your browser…</div>
+      <div id="engine-error" class="error" role="alert" hidden></div>
+      <form id="resume-form" class="resume-form" novalidate>
+        <label for="resume-text">Paste your résumé</label>
+        <textarea id="resume-text" rows="12" spellcheck="false" autocomplete="off"
+          placeholder="Paste the text of your résumé here…"></textarea>
+        <div class="actions">
+          <button type="submit" id="analyze-btn" class="primary" disabled>Analyze</button>
+          <button type="button" id="sample-btn">Try a sample résumé</button>
+          <label class="file-btn">Open a .txt file<input type="file" id="file-input" accept=".txt,text/plain"></label>
+          <button type="button" id="clear-btn">Clear</button>
+        </div>
+        <p class="muted small">The sample is a fictional résumé. A .txt file is read locally with the browser's
+          FileReader; it is not uploaded.</p>
+      </form>
+
+      <div id="results" class="results" hidden tabindex="-1" aria-labelledby="results-h">
+        <h3 id="results-h">Your results</h3>
+        <div class="score-row">
+          <div class="score">
+            <span class="score-num" id="score-num">0</span><span class="score-unit">/ 100</span>
+            <meter id="score-meter" min="0" max="100" low="40" high="70" optimum="100" value="0"
+              aria-labelledby="score-label"></meter>
+            <span id="score-label" class="small">Match score: demand-weighted share of the <span id="score-n">30</span>
+              most in-demand skills that your résumé mentions.</span>
+          </div>
+          <div class="fit">
+            <h4>Closest job families</h4>
+            <ol class="plain" id="fit-list"></ol>
+          </div>
+        </div>
+        <div class="two-col">
+          <section aria-labelledby="have-h">
+            <h4 id="have-h"><span aria-hidden="true">✓</span> Skills you have</h4>
+            <p class="small muted">Ranked by how many postings ask for them. Snippets show where we found each one.</p>
+            <ul class="skill-list have" id="have-list"></ul>
+          </section>
+          <section aria-labelledby="missing-h">
+            <h4 id="missing-h"><span aria-hidden="true">+</span> Top in-demand skills you are missing</h4>
+            <p class="small muted">The most requested skills we did not find in your résumé.</p>
+            <ol class="skill-list missing" id="missing-list"></ol>
+          </section>
+        </div>
+        <section aria-labelledby="postings-h">
+          <h4 id="postings-h">Postings that best match your skills</h4>
+          <ol class="plain" id="postings-list"></ol>
+        </section>
+        <p class="small muted" id="results-meta"></p>
+      </div>
+    </section>
+
+    <!-- ===================== How it works ===================== -->
+    <section id="how" class="wrap" aria-labelledby="how-h">
+      <h2 id="how-h">How it works</h2>
+      <ol class="pipeline">
+        <li><span class="badge spacy">spaCy</span> <strong>Build time, on Netlify.</strong> <code>en_core_web_sm</code>
+          finds companies (ORG) and locations (GPE/LOC). An EntityRuler placed before NER tags skills, tools and job
+          titles from our skill list. Noun chunks and lemmas suggest new skill phrases.</li>
+        <li><span class="badge nltk">NLTK</span> <strong>Build time, on Netlify.</strong> One shared
+          <code>RegexpTokenizer</code> keeps tokens like <code>c++</code>, <code>node.js</code> and
+          <code>ci/cd</code> whole. Stopwords are removed, <code>MWETokenizer</code> joins multi-word skills,
+          <code>FreqDist</code> counts how many postings ask for each skill, and bigram/trigram collocations find
+          multi-word phrases.</li>
+        <li><span class="badge both">NLTK + spaCy</span> <strong>Merge.</strong> A phrase that is both a strong collocation
+          and a frequent noun chunk becomes a candidate skill. The build compares NLTK and spaCy skill sets per posting.
+          Everything is saved as static JSON.</li>
+        <li><span class="badge nltk">NLTK in your browser</span> <strong>Run time.</strong> A Web Worker loads Pyodide
+          314.0.8 and NLTK 3.9.4, then runs the same tokenizer file the build used (<code>textutils.py</code>) on your
+          résumé. Only static files are downloaded; your text stays in the tab.</li>
+      </ol>
+      <p class="muted small">spaCy is not available in the browser (it is not a prebuilt Pyodide package), so it runs
+        only at build time. There are no servers, functions, databases or analytics. See the
+        <a href="resources.html">Resources</a> page for every library, dataset and guide we used.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Résumé ↔ Job Posting Matcher, an NLP final project using NLTK and spaCy. Static site on Netlify; your résumé never
+        leaves your browser.</p>
+      <p><a href="resources.html">Resources and sources</a> ·
+        <a href="https://github.com/Val1212-M/VM_NLPFinal" rel="noopener">GitHub repository</a></p>
+    </div>
+  </footer>
+</body>
+</html>

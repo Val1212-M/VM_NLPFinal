@@ -1,0 +1,505 @@
+{
+  "skill_extraction": {
+    "NLTK matcher (browser)": {
+      "synthetic postings": {
+        "precision": 0.971,
+        "recall": 1.0,
+        "f1": 0.985,
+        "tp": 2403,
+        "fp": 73,
+        "fn": 1,
+        "recall_in_vocab": 1.0,
+        "docs": 240
+      },
+      "hand-written postings": {
+        "precision": 1.0,
+        "recall": 0.58,
+        "f1": 0.734,
+        "tp": 69,
+        "fp": 0,
+        "fn": 50,
+        "recall_in_vocab": 0.726,
+        "docs": 12
+      },
+      "résumés": {
+        "precision": 1.0,
+        "recall": 0.944,
+        "f1": 0.971,
+        "tp": 68,
+        "fp": 0,
+        "fn": 4,
+        "recall_in_vocab": 0.944,
+        "docs": 5
+      },
+      "all": {
+        "precision": 0.972,
+        "recall": 0.979,
+        "f1": 0.975,
+        "tp": 2540,
+        "fp": 73,
+        "fn": 55,
+        "recall_in_vocab": 0.988,
+        "docs": 257
+      }
+    },
+    "spaCy EntityRuler": {
+      "synthetic postings": {
+        "precision": 0.978,
+        "recall": 0.995,
+        "f1": 0.986,
+        "tp": 2392,
+        "fp": 54,
+        "fn": 12,
+        "recall_in_vocab": 0.995,
+        "docs": 240
+      },
+      "hand-written postings": {
+        "precision": 1.0,
+        "recall": 0.563,
+        "f1": 0.72,
+        "tp": 67,
+        "fp": 0,
+        "fn": 52,
+        "recall_in_vocab": 0.705,
+        "docs": 12
+      },
+      "résumés": {
+        "precision": 1.0,
+        "recall": 0.889,
+        "f1": 0.941,
+        "tp": 64,
+        "fp": 0,
+        "fn": 8,
+        "recall_in_vocab": 0.889,
+        "docs": 5
+      },
+      "all": {
+        "precision": 0.979,
+        "recall": 0.972,
+        "f1": 0.976,
+        "tp": 2523,
+        "fp": 54,
+        "fn": 72,
+        "recall_in_vocab": 0.981,
+        "docs": 257
+      }
+    },
+    "union": {
+      "synthetic postings": {
+        "precision": 0.971,
+        "recall": 1.0,
+        "f1": 0.985,
+        "tp": 2403,
+        "fp": 73,
+        "fn": 1,
+        "recall_in_vocab": 1.0,
+        "docs": 240
+      },
+      "hand-written postings": {
+        "precision": 1.0,
+        "recall": 0.58,
+        "f1": 0.734,
+        "tp": 69,
+        "fp": 0,
+        "fn": 50,
+        "recall_in_vocab": 0.726,
+        "docs": 12
+      },
+      "résumés": {
+        "precision": 1.0,
+        "recall": 0.944,
+        "f1": 0.971,
+        "tp": 68,
+        "fp": 0,
+        "fn": 4,
+        "recall_in_vocab": 0.944,
+        "docs": 5
+      },
+      "all": {
+        "precision": 0.972,
+        "recall": 0.979,
+        "f1": 0.975,
+        "tp": 2540,
+        "fp": 73,
+        "fn": 55,
+        "recall_in_vocab": 0.988,
+        "docs": 257
+      }
+    },
+    "intersection": {
+      "synthetic postings": {
+        "precision": 0.978,
+        "recall": 0.995,
+        "f1": 0.986,
+        "tp": 2392,
+        "fp": 54,
+        "fn": 12,
+        "recall_in_vocab": 0.995,
+        "docs": 240
+      },
+      "hand-written postings": {
+        "precision": 1.0,
+        "recall": 0.563,
+        "f1": 0.72,
+        "tp": 67,
+        "fp": 0,
+        "fn": 52,
+        "recall_in_vocab": 0.705,
+        "docs": 12
+      },
+      "résumés": {
+        "precision": 1.0,
+        "recall": 0.889,
+        "f1": 0.941,
+        "tp": 64,
+        "fp": 0,
+        "fn": 8,
+        "recall_in_vocab": 0.889,
+        "docs": 5
+      },
+      "all": {
+        "precision": 0.979,
+        "recall": 0.972,
+        "f1": 0.976,
+        "tp": 2523,
+        "fp": 54,
+        "fn": 72,
+        "recall_in_vocab": 0.981,
+        "docs": 257
+      }
+    }
+  },
+  "nltk_matcher_top_false_positives": [
+    {
+      "skill": "leadership",
+      "count": 18,
+      "docs": [
+        "s004",
+        "s005",
+        "s006",
+        "s007",
+        "s008"
+      ]
+    },
+    {
+      "skill": "observability",
+      "count": 14,
+      "docs": [
+        "s212",
+        "s213",
+        "s217",
+        "s219",
+        "s220"
+      ]
+    },
+    {
+      "skill": "data quality",
+      "count": 12,
+      "docs": [
+        "s031",
+        "s033",
+        "s035",
+        "s038",
+        "s039"
+      ]
+    },
+    {
+      "skill": "business intelligence",
+      "count": 8,
+      "docs": [
+        "s002",
+        "s005",
+        "s007",
+        "s013",
+        "s015"
+      ]
+    },
+    {
+      "skill": "computer vision",
+      "count": 6,
+      "docs": [
+        "s151",
+        "s155",
+        "s156",
+        "s163",
+        "s176"
+      ]
+    },
+    {
+      "skill": "communication",
+      "count": 3,
+      "docs": [
+        "s063",
+        "s066",
+        "s072"
+      ]
+    },
+    {
+      "skill": "machine learning",
+      "count": 3,
+      "docs": [
+        "s163",
+        "s164",
+        "s165"
+      ]
+    },
+    {
+      "skill": "spark",
+      "count": 2,
+      "docs": [
+        "s072",
+        "s154"
+      ]
+    },
+    {
+      "skill": "collaboration",
+      "count": 2,
+      "docs": [
+        "s104",
+        "s168"
+      ]
+    },
+    {
+      "skill": "natural language processing",
+      "count": 2,
+      "docs": [
+        "s164",
+        "s180"
+      ]
+    },
+    {
+      "skill": "digital marketing",
+      "count": 2,
+      "docs": [
+        "s193",
+        "s195"
+      ]
+    },
+    {
+      "skill": "seo",
+      "count": 1,
+      "docs": [
+        "s190"
+      ]
+    }
+  ],
+  "nltk_matcher_top_false_negatives": [
+    {
+      "skill": "presentation skills",
+      "count": 3,
+      "in_vocab": true,
+      "docs": [
+        "h009",
+        "r3_marketing",
+        "sample_resume"
+      ]
+    },
+    {
+      "skill": "data cleaning",
+      "count": 2,
+      "in_vocab": true,
+      "docs": [
+        "h001",
+        "sample_resume"
+      ]
+    },
+    {
+      "skill": "communication",
+      "count": 2,
+      "in_vocab": true,
+      "docs": [
+        "h001",
+        "h011"
+      ]
+    },
+    {
+      "skill": "machine learning",
+      "count": 2,
+      "in_vocab": true,
+      "docs": [
+        "h002",
+        "h011"
+      ]
+    },
+    {
+      "skill": "alteryx",
+      "count": 1,
+      "in_vocab": false,
+      "docs": [
+        "h001"
+      ]
+    },
+    {
+      "skill": "time series",
+      "count": 1,
+      "in_vocab": true,
+      "docs": [
+        "h001"
+      ]
+    },
+    {
+      "skill": "power query",
+      "count": 1,
+      "in_vocab": false,
+      "docs": [
+        "h001"
+      ]
+    },
+    {
+      "skill": "lightgbm",
+      "count": 1,
+      "in_vocab": false,
+      "docs": [
+        "h002"
+      ]
+    },
+    {
+      "skill": "jupyter",
+      "count": 1,
+      "in_vocab": true,
+      "docs": [
+        "h002"
+      ]
+    },
+    {
+      "skill": "survival analysis",
+      "count": 1,
+      "in_vocab": false,
+      "docs": [
+        "h002"
+      ]
+    },
+    {
+      "skill": "feature engineering",
+      "count": 1,
+      "in_vocab": true,
+      "docs": [
+        "h002"
+      ]
+    },
+    {
+      "skill": "causal inference",
+      "count": 1,
+      "in_vocab": false,
+      "docs": [
+        "h002"
+      ]
+    },
+    {
+      "skill": "s3",
+      "count": 1,
+      "in_vocab": false,
+      "docs": [
+        "h003"
+      ]
+    },
+    {
+      "skill": "data pipeline",
+      "count": 1,
+      "in_vocab": true,
+      "docs": [
+        "h003"
+      ]
+    },
+    {
+      "skill": "model deployment",
+      "count": 1,
+      "in_vocab": true,
+      "docs": [
+        "h004"
+      ]
+    }
+  ],
+  "gold_skills_not_in_vocabulary": [
+    "active directory",
+    "alteryx",
+    "azure devops",
+    "bicep",
+    "causal inference",
+    "datadog",
+    "dax",
+    "klaviyo",
+    "lightgbm",
+    "meta ads manager",
+    "nltk",
+    "onnx",
+    "pagerduty",
+    "playwright",
+    "power query",
+    "powershell",
+    "pulumi",
+    "s3",
+    "shopify",
+    "spacy",
+    "ssis",
+    "storybook",
+    "survival analysis",
+    "triton inference server"
+  ],
+  "ner_postings_pct": {
+    "company": 60.7,
+    "city": 99.6,
+    "title": 99.2
+  },
+  "ner_misses_sample": {
+    "company": [
+      "h004: Pinecone Labs -> ORG ['ONNX', 'Triton Inference Server']",
+      "h005: Starling Payments -> ORG []",
+      "h010: Lighthouse Legal Tech -> ORG []",
+      "h011: Redwood Civic Data -> ORG ['NLTK']",
+      "s003: Summit Ridge Outdoor -> ORG []",
+      "s008: Lighthouse Legal Tech -> ORG []",
+      "s010: Orchid Biotech -> ORG []",
+      "s011: Hollow Oak Hospitality -> ORG []"
+    ],
+    "city": [
+      "s182: Raleigh -> GPE ['United States']"
+    ],
+    "title": [
+      "h002: Data Scientist",
+      "h005: Backend Engineer"
+    ]
+  },
+  "resume_family": [
+    {
+      "resume": "sample_resume",
+      "expected": "Data Analyst",
+      "predicted": "Data Scientist",
+      "fit": 65.5,
+      "match_score": 51.7,
+      "ok": false
+    },
+    {
+      "resume": "r1_ml_engineer",
+      "expected": "Machine Learning Engineer",
+      "predicted": "Machine Learning Engineer",
+      "fit": 79.4,
+      "match_score": 48.2,
+      "ok": true
+    },
+    {
+      "resume": "r2_frontend",
+      "expected": "Frontend Engineer",
+      "predicted": "Frontend Engineer",
+      "fit": 62.8,
+      "match_score": 5.5,
+      "ok": true
+    },
+    {
+      "resume": "r3_marketing",
+      "expected": "Marketing Analyst",
+      "predicted": "Marketing Analyst",
+      "fit": 43.0,
+      "match_score": 6.6,
+      "ok": true
+    },
+    {
+      "resume": "r4_devops",
+      "expected": "DevOps Engineer",
+      "predicted": "DevOps Engineer",
+      "fit": 53.4,
+      "match_score": 10.2,
+      "ok": true
+    }
+  ]
+}

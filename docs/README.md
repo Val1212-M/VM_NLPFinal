@@ -18,6 +18,7 @@ browser and never uploaded.**
 | 03 | [03-dataset.md](03-dataset.md) | Data plan: curated sample committed to the repo (primary), plus two public Hugging Face datasets downloadable without login (one with full text, one with Apache-2.0 skill labels); schema of the sample |
 | 04 | [04-netlify-and-pyodide.md](04-netlify-and-pyodide.md) | What Netlify can and can't run (build-time Python ✅, Python Functions ❌), Pyodide 314.0.8 package support (nltk ✅, spaCy ❌), options compared, privacy/CSP |
 | 05 | [05-architecture.md](05-architecture.md) | Recommended architecture, repo layout, JSON data contracts, build and matcher steps, UI, agent roles, tests, risks |
+| 06 | [06-evaluation.md](06-evaluation.md) | Generated evaluation of the built app: precision/recall/F1 for NLTK vs spaCy, NER checks, and an honest list of mistakes |
 | — | [expert-roster.md](expert-roster.md) | The 13 expert agents (incl. orchestrator, meta, NLTK, spaCy, skills-taxonomy curator), one-line job descriptions, 22-skill catalog and agent × skill matrix showing shared skills |
 | — | [agent-brains.md](agent-brains.md) | Persona name, personality, model (opus/sonnet/haiku) and rationale, preloaded skills and knowledge folder for each agent; how the agents in `.claude/agents/`, skills in `.claude/skills/` and notes in `knowledge/` are wired together |
 
