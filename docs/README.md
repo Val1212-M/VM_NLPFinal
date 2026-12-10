@@ -19,6 +19,7 @@ browser and never uploaded.**
 | 04 | [04-netlify-and-pyodide.md](04-netlify-and-pyodide.md) | What Netlify can and can't run (build-time Python ✅, Python Functions ❌), Pyodide 314.0.8 package support (nltk ✅, spaCy ❌), options compared, privacy/CSP |
 | 05 | [05-architecture.md](05-architecture.md) | Recommended architecture, repo layout, JSON data contracts, build and matcher steps, UI, agent roles, tests, risks |
 | — | [expert-roster.md](expert-roster.md) | The 13 expert agents (incl. orchestrator, meta, NLTK, spaCy, skills-taxonomy curator), one-line job descriptions, 22-skill catalog and agent × skill matrix showing shared skills |
+| — | [agent-brains.md](agent-brains.md) | Persona name, personality, model (opus/sonnet/haiku) and rationale, preloaded skills and knowledge folder for each agent; how the agents in `.claude/agents/`, skills in `.claude/skills/` and notes in `knowledge/` are wired together |
 
 ## Key findings (TL;DR)
 

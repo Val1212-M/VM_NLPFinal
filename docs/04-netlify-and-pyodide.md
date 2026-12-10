@@ -42,8 +42,10 @@ servers at request time.
   NLTK_DATA = "./nltk_data"
 ```
 
-(Netlify may install `requirements.txt` on its own before the command runs, as part of dependency
-management. Keeping the explicit `pip install` is harmless and makes the build self-describing.)
+(Confirmed in Netlify's *Manage dependencies* doc: Netlify installs `requirements.txt` automatically
+before the build command runs, and it takes precedence over a Pipfile. Keeping the explicit
+`pip install` is harmless and makes the build self-describing.
+<https://docs.netlify.com/build/configure-builds/manage-dependencies/>)
 
 ## 2. Netlify Functions: no Python ❌ (and we don't want them anyway)
 

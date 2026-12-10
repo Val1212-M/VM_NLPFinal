@@ -48,7 +48,7 @@ STOP |= {"experience", "work", "team", "strong", "ability", "including", "etc", 
          "candidate", "role", "position", "job", "company", "required", "preferred"}  # posting boilerplate
 ```
 
-* The English list has about 180 words. Postings need a **domain stoplist** on top of it (the words
+* The English list has 198 words (measured with nltk 3.9.4). Postings need a **domain stoplist** on top of it (the words
   above). Without it, the top of the `FreqDist` is "experience", "team", "work".
 * **Do not delete stopwords before building n-grams.** Deleting them first creates bigrams that never
   appeared in the text: "experience **with** data" turns into the bigram `experience data`. Filter
